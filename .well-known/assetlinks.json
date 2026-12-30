@@ -4,7 +4,10 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.anasaboraia_spec.twa",
-      "sha256_cert_fingerprints": ["5D:6D:BF:01:A8:18:95:54:7A:8C:DF:83:9D:15:30:73:29:85:A2:C4:B6:28:B5:20:03:F2:69:E4:32:62:FF:03"]
+      "sha256_cert_fingerprints": [
+        "5D:6D:BF:01:A8:18:95:54:7A:8C:DF:83:9D:15:30:73:29:85:A2:C4:B6:28:B5:20:03:F2:69:E4:32:62:FF:03",
+        "22:B0:99:12:60:F0:41:0F:DA:2B:DC:F6:2B:14:4A:F8:31:12:09:AF:BB:3A:B0:0F:BD:53:8E:A2:4E:BA:25:F8"
+      ]
     }
   },
   {
